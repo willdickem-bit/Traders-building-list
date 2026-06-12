@@ -1,0 +1,156 @@
+
+		/////////////////////////////////////////////////////////////////////////////////////////////////
+        //                                                                                             //
+        //      DayZ Building Supplies Trader Configuration                                            //
+        //      Compatible with DayZ Trader Mod Extension System                                      //
+        //      Built from Official DayZ Classnames - Building Materials Only                        //
+        //                                                                                             //
+        //      Only Singleline Comments work. Don't use Multiline Comments!                           //
+        //      /* THIS COMMENT WILL CRASH THE SERVER! */                                              //
+        //      // THIS COMMENT WORKS!                                                                 //
+        //                                                                                             //
+        //      Format: ClassName, Quantity, Buyvalue, Sellvalue                                       //
+        //      Quantity: * = unlimited, 1-999 = max, V = vehicle, M = magazine, W = weapon, S = meat  //
+        //      Buyvalue: -1 = cannot be bought by players                                              //
+        //      Sellvalue: -1 = cannot be sold to trader                                                //
+        //                                                                                             //
+        /////////////////////////////////////////////////////////////////////////////////////////////////
+
+<Trader> Building Supplies Trader
+
+	<Category> Fasteners & Hardware
+		// Nails
+		Nail,						*,	15,		6
+		NailBox,					*,	300,		120
+		
+		// Locks
+		CombinationLock,			*,	700,		100
+		CombinationLock4,			*,	900,		200
+		
+	<Category> Lumber & Wood
+		// Wood Materials
+		WoodenPlank,				10,	-1,		1200
+		WoodenLog,					*,	100,		40
+		PileOfWoodenPlanks,			*,	200,		80
+		LongWoodenStick,			*,	50,		20
+		WoodenStick,				*,	30,		12
+		Firewood,					*,	25,		10
+		
+	<Category> Metal Materials
+		// Metal and Wire
+		MetalPlate,					*,	6000,		1500
+		MetalWire,					*,	2000,		500
+		BarbedWire,					*,	500,		200
+		Pipe,						*,	45000,		7000
+		
+	<Category> Adhesives & Fastening
+		// Glues and Sealants
+		EpoxyPutty,					*,	30000,		8700
+		DuctTape,					*,	-1,		5000
+		
+	<Category> Rope & Cordage
+		// Rope and Wire
+		Rope,						*,	3000,		2000
+		
+	<Category> Storage & Organization
+		// Storage Containers
+		SeaChest,					*,	50000,		3800
+		SmallProtectorCase,			*,	10000,		2500
+		AmmoBox,					*,	3000,		700
+		
+	<Category> Miscellaneous Supplies
+		// Various Materials
+		Paper,						*,	500,		100
+		TannedLeather,				*,	500,		100
+		AntiPestsSpray,				*,	1000,		200
+		Hook,						*,	150,		60
+		BoneHook,					*,	120,		50
+		Netting,					1,	-1,		100
+		BurlapSack,					*,	-1,		200
+		Stone,						*,	20,		8
+		SmallStone,					*,	15,		6
+		Bone,						*,	50,		20
+		GardenLime,					*,	200,		80
+		
+	<Category> Lighting & Illumination
+		// Lights
+		Flashlight,					*,	-1,		1000
+		PortableGasLamp,			*,	500,		200
+		Spotlight,					*,	10000,		2500
+		XmasLights,					*,	2000,		500
+		
+	<Category> Containers & Fuel
+		// Gas and Canisters
+		SmallGasCanister,			*,	800,		200
+		MediumGasCanister,			*,	1000,		200
+		LargeGasCanister,			*,	2000,		500
+		CanisterGasoline,			*,	10000,		2500
+		PortableGasStove,			*,	5000,		1200
+		
+	<Category> Cooking & Heating
+		// Cooking Gear
+		Pot,						M,	50000,		20000
+		FryingPan,					*,	15000,		3000
+		Tripod,						*,	1200,		600
+		BearTrap,					*,	10000,		5000
+		
+	<Category> Camping & Shelter
+		// Tents and Camouflage
+		MediumTent,					*,	50000,		12500
+		MediumTent_Green,			*,	50000,		12500
+		MediumTent_Orange,			*,	50000,		12500
+		LargeTent,					*,	120000,		30000
+		CarTent,					*,	200000,		50000
+		PartyTent,					*,	75000,		14000
+		PartyTent_Blue,				*,	75000,		14000
+		PartyTent_Brown,			*,	75000,		14000
+		PartyTent_Lunapark,			*,	75000,		14000
+		CamoNet,					*,	10000,		3500
+		
+	<Category> Barrels & Storage Units
+		// Various Barrel Types
+		BarrelHoles_Blue,			*,	10000,		2500
+		BarrelHoles_Green,			*,	10000,		2500
+		BarrelHoles_Red,			*,	10000,		2500
+		BarrelHoles_Yellow,			*,	10000,		2500
+		Barrel_Blue,				M,	30000,		7500
+		Barrel_Green,				M,	30000,		7500
+		Barrel_Red,					M,	30000,		7500
+		Barrel_Yellow,				M,	30000,		7500
+		
+	<Category> Fortifications & Defense
+		// Defensive Materials
+		HescoBox,					*,	7000,		1700
+		FenceKit,					*,	5000,		1500
+		WatchtowerKit,				*,	8000,		2000
+		Fabric,						*,	2000,		500
+		
+	<Category> Power & Utilities
+		// Generators and Power
+		PowerGenerator,				*,	100000,		25000
+		CableReel,					*,	4000,		1000
+		Battery9V,					*,	50000,		7500
+		BatteryCharger,				*,	8000,		3000
+		
+	<Category> Decorative Items
+		// Decorations
+		Candle,						*,	100,		40
+		PetrolLighter,				*,	75000,		8500
+		Matchbox,					*,	2000,		500
+		Roadflare,					*,	-1,		400
+		Chemlight_White,			*,	500,		100
+		Chemlight_Red,				*,	500,		100
+		Chemlight_Green,			*,	500,		100
+		Chemlight_Blue,				*,	500,		100
+		Chemlight_Yellow,			*,	500,		100
+		
+	<Category> Survival & Crafting Materials
+		// Survival Items
+		Rag,						*,	50,		20
+		BurlapStrip,				*,	60,		25
+		SharpWoodenStick,			*,	40,		15
+		Spear,						*,	500,		200
+		Torch,						*,	150,		60
+		LongTorch,					*,	200,		80
+
+</Trader>
